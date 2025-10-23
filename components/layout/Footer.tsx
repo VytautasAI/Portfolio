@@ -18,7 +18,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8 items-center">
           {/* Brand */}
           <div>
-            <h3 className="text-2xl font-bold text-white dark:text-slate-100 mb-2">Vytautas Brauka</h3>
+            <h3 className="text-2xl font-bold text-white dark:text-slate-100 mb-2">Vytautas Briauka</h3>
             <p className="text-slate-400 dark:text-slate-500">
               Full Stack Developer passionate about creating exceptional digital experiences.
             </p>
@@ -59,7 +59,7 @@ const Footer = () => {
 
         <div className="border-t border-slate-800 dark:border-slate-700 mt-8 pt-8 text-center">
           <p className="flex items-center justify-center text-slate-400 dark:text-slate-500">
-            Made by Vytautas Brauka
+            Made by Vytautas Briauka
             <span className="mx-2">•</span>
             © {currentYear} All rights reserved.
           </p>
